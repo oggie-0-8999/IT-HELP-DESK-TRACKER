@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080f1f">
+    <title>IT Help Desk Ticket Tracker</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header>
+    <h1>IT Help Desk Ticket Tracker</h1>
+    <p>Manage and monitor computer problems</p>
+</header>
+
+<div class="container">
+
+    <!-- STATISTICS -->
+    <div class="stats">
+
+        <div class="card">
+            <h3>Total Tickets</h3>
+            <h2 id="total">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Pending</h3>
+            <h2 id="pending">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>In Progress</h3>
+            <h2 id="inProgress">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Resolved</h3>
+            <h2 id="resolved">0</h2>
+        </div>
+
+    </div>
+
+    <!-- SUBMIT TICKET -->
+    <section>
+        <h2>Submit a Ticket</h2>
+
+        <form id="ticketForm">
+
+            <label for="username">Name</label>
+            <input type="text" id="username"
+                placeholder="Enter your name" required maxlength="60">
+
+            <label for="problem">Problem</label>
+            <textarea id="problem"
+                placeholder="Describe your computer problem"
+                required maxlength="1000"></textarea>
+
+            <label for="priority">Urgency Level</label>
+            <select id="priority">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <button type="submit">Submit Ticket</button>
+
+        </form>
+    </section>
+
+    <!-- TICKET RECORDS -->
+    <section>
+        <h2>Ticket Records</h2>
+
+        <div id="ticketList">
+            <p class="empty">No tickets available.</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>IT Help Desk Ticket Tracker © 2026 | Student Project</p>
+</footer>
+
+<script src="Input.js"></script>
+
+</body>
+</html>
